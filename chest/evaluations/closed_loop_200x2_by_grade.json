@@ -1,0 +1,248 @@
+{
+  "actor_sha": "82ddfe95ee383cd4cf62c65d6f080a46138ad43fbdd92f19e28d9272ea4e0d33",
+  "estimator_sha": "9d2b07c451876d6cfc62a1b69df540f6415543fd9606fc796722d998c359cfad",
+  "grades": {
+    "B1": {
+      "seed": 2631301,
+      "contract": {
+        "n": 200,
+        "reference_speed_mps": 0.05,
+        "drive_cap_N": 16.353830151000004,
+        "robot_weight_N": 327.07660302000005,
+        "ramp_s": 1.0,
+        "force_on_N": 2.45307452265,
+        "force_done_N": 9.8122980906,
+        "force_rate_done_N_s": 16.353830151000004,
+        "contact_latch_steps": 3,
+        "min_drive_time_s": 0.5,
+        "min_reference_travel_m": 0.03,
+        "stable_s": 0.4,
+        "root_height_fraction": 0.6,
+        "torso_tilt_deg": 59.99999999999999,
+        "ema": 0.8,
+        "policy_dt_s": 0.02,
+        "physics_dt_s": 0.005,
+        "estimator_double_filter": false
+      },
+      "paired_both_10_200_N": {
+        "native": {
+          "n": 197,
+          "success": 185,
+          "standing": 185,
+          "fell": 0,
+          "both": 185,
+          "peak_P50_N": 69.11445617675781,
+          "peak_P95_N": 140.67583923339842,
+          "peak_above200": 0,
+          "failed_lt10_N": 0,
+          "failed_10_to_200_N": 12
+        },
+        "estimated": {
+          "n": 197,
+          "success": 188,
+          "standing": 185,
+          "fell": 0,
+          "both": 185,
+          "peak_P50_N": 73.49361419677734,
+          "peak_P95_N": 138.73959960937498,
+          "peak_above200": 0,
+          "failed_lt10_N": 0,
+          "failed_10_to_200_N": 9
+        }
+      },
+      "all": {
+        "native": {
+          "n": 200,
+          "success": 187,
+          "standing": 186,
+          "fell": 1,
+          "both": 186,
+          "peak_P50_N": 69.31528091430664,
+          "peak_P95_N": 145.48492279052718,
+          "peak_above200": 2,
+          "failed_lt10_N": 0,
+          "failed_10_to_200_N": 12
+        },
+        "estimated": {
+          "n": 200,
+          "success": 190,
+          "standing": 186,
+          "fell": 0,
+          "both": 186,
+          "peak_P50_N": 73.58572769165039,
+          "peak_P95_N": 140.22001037597653,
+          "peak_above200": 2,
+          "failed_lt10_N": 0,
+          "failed_10_to_200_N": 9
+        }
+      },
+      "paired": {
+        "native_only_success": 7,
+        "estimated_only_success": 10
+      },
+      "changed_estimated_actor_frames": 3231
+    },
+    "B2": {
+      "seed": 2631302,
+      "contract": {
+        "n": 200,
+        "reference_speed_mps": 0.1,
+        "drive_cap_N": 32.70766030200001,
+        "robot_weight_N": 327.07660302000005,
+        "ramp_s": 0.5,
+        "force_on_N": 2.45307452265,
+        "force_done_N": 9.8122980906,
+        "force_rate_done_N_s": 16.353830151000004,
+        "contact_latch_steps": 3,
+        "min_drive_time_s": 0.5,
+        "min_reference_travel_m": 0.03,
+        "stable_s": 0.4,
+        "root_height_fraction": 0.6,
+        "torso_tilt_deg": 59.99999999999999,
+        "ema": 0.8,
+        "policy_dt_s": 0.02,
+        "physics_dt_s": 0.005,
+        "estimator_double_filter": false
+      },
+      "paired_both_10_200_N": {
+        "native": {
+          "n": 189,
+          "success": 185,
+          "standing": 184,
+          "fell": 0,
+          "both": 184,
+          "peak_P50_N": 80.83446502685547,
+          "peak_P95_N": 117.43743133544922,
+          "peak_above200": 0,
+          "failed_lt10_N": 0,
+          "failed_10_to_200_N": 4
+        },
+        "estimated": {
+          "n": 189,
+          "success": 185,
+          "standing": 182,
+          "fell": 0,
+          "both": 182,
+          "peak_P50_N": 81.41613006591797,
+          "peak_P95_N": 124.59797210693358,
+          "peak_above200": 0,
+          "failed_lt10_N": 0,
+          "failed_10_to_200_N": 4
+        }
+      },
+      "all": {
+        "native": {
+          "n": 200,
+          "success": 191,
+          "standing": 187,
+          "fell": 0,
+          "both": 187,
+          "peak_P50_N": 80.65244674682617,
+          "peak_P95_N": 121.5047973632812,
+          "peak_above200": 3,
+          "failed_lt10_N": 5,
+          "failed_10_to_200_N": 4
+        },
+        "estimated": {
+          "n": 200,
+          "success": 190,
+          "standing": 185,
+          "fell": 0,
+          "both": 185,
+          "peak_P50_N": 81.40574264526367,
+          "peak_P95_N": 136.80023574829093,
+          "peak_above200": 4,
+          "failed_lt10_N": 5,
+          "failed_10_to_200_N": 4
+        }
+      },
+      "paired": {
+        "native_only_success": 4,
+        "estimated_only_success": 3
+      },
+      "changed_estimated_actor_frames": 2821
+    },
+    "C": {
+      "seed": 2631303,
+      "contract": {
+        "n": 200,
+        "reference_speed_mps": 0.2,
+        "drive_cap_N": 49.061490453000005,
+        "robot_weight_N": 327.07660302000005,
+        "ramp_s": 0.25,
+        "force_on_N": 2.45307452265,
+        "force_done_N": 9.8122980906,
+        "force_rate_done_N_s": 16.353830151000004,
+        "contact_latch_steps": 3,
+        "min_drive_time_s": 0.5,
+        "min_reference_travel_m": 0.03,
+        "stable_s": 0.4,
+        "root_height_fraction": 0.6,
+        "torso_tilt_deg": 59.99999999999999,
+        "ema": 0.8,
+        "policy_dt_s": 0.02,
+        "physics_dt_s": 0.005,
+        "estimator_double_filter": false
+      },
+      "paired_both_10_200_N": {
+        "native": {
+          "n": 194,
+          "success": 194,
+          "standing": 194,
+          "fell": 0,
+          "both": 194,
+          "peak_P50_N": 111.837158203125,
+          "peak_P95_N": 149.0933753967285,
+          "peak_above200": 0,
+          "failed_lt10_N": 0,
+          "failed_10_to_200_N": 0
+        },
+        "estimated": {
+          "n": 194,
+          "success": 194,
+          "standing": 193,
+          "fell": 0,
+          "both": 193,
+          "peak_P50_N": 111.52330017089844,
+          "peak_P95_N": 148.4486129760742,
+          "peak_above200": 0,
+          "failed_lt10_N": 0,
+          "failed_10_to_200_N": 0
+        }
+      },
+      "all": {
+        "native": {
+          "n": 200,
+          "success": 195,
+          "standing": 195,
+          "fell": 0,
+          "both": 195,
+          "peak_P50_N": 111.6009750366211,
+          "peak_P95_N": 151.21120681762693,
+          "peak_above200": 1,
+          "failed_lt10_N": 4,
+          "failed_10_to_200_N": 0
+        },
+        "estimated": {
+          "n": 200,
+          "success": 195,
+          "standing": 193,
+          "fell": 0,
+          "both": 193,
+          "peak_P50_N": 111.21502304077148,
+          "peak_P95_N": 151.47132568359365,
+          "peak_above200": 2,
+          "failed_lt10_N": 4,
+          "failed_10_to_200_N": 0
+        }
+      },
+      "paired": {
+        "native_only_success": 0,
+        "estimated_only_success": 0
+      },
+      "changed_estimated_actor_frames": 2921
+    }
+  },
+  "paired": true,
+  "current_model_not_modified": true
+}

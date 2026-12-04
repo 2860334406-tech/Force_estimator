@@ -1,0 +1,1991 @@
+{
+  "grades": {
+    "B1": {
+      "grade": "B1",
+      "seed": 2630101,
+      "n_pairs": 200,
+      "pair_jointly_valid_frames": 55729,
+      "wet": {
+        "counts": {
+          "valid": 113678,
+          "on": 1388,
+          "off": 112290,
+          "first_contact": 513,
+          "miss": 124,
+          "first_miss": 36,
+          "false": 277,
+          "true_geom": 1380,
+          "pred_geom_missing": 166,
+          "over10_equiv": 19,
+          "over10_episodes": 3,
+          "contact_episodes": 194,
+          "episodes_with_valid": 200
+        },
+        "count200": {
+          "episodes": 200,
+          "raw_valid_frames": 114009,
+          "valid_frames": 113678,
+          "episodes_hit_over200": 3,
+          "cut_over200_frames": 331,
+          "dry": false,
+          "source_sha": "735339aab9a5092b3ff78335273cead61b7e1e9f3559590ba4687ced80dd5c0e"
+        },
+        "main_clean": {
+          "contact": {
+            "n": 113678,
+            "mae": 0.0035275075212442162,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "force_BW": {
+            "n": 1388,
+            "mae": 0.001936185990610517,
+            "p95": 0.008054965175688267,
+            "max": 0.026634935289621353
+          },
+          "dir_x": {
+            "n": 1380,
+            "mae": 0.1226135392119919,
+            "p95": 0.9992035031318665,
+            "max": 0.9999992251396179
+          },
+          "dir_y": {
+            "n": 1380,
+            "mae": 0.04146837565657852,
+            "p95": 0.11005851626396179,
+            "max": 0.23029007017612457
+          },
+          "dir_z": {
+            "n": 1380,
+            "mae": 0.02074527321661478,
+            "p95": 0.052303675562143326,
+            "max": 0.24982483685016632
+          },
+          "point_x_mm": {
+            "n": 1380,
+            "mae": 15.431328914865203,
+            "p95": 95.3060302734375,
+            "max": 145.96676635742188
+          },
+          "point_y_mm": {
+            "n": 1380,
+            "mae": 4.349076396321365,
+            "p95": 11.67477798461914,
+            "max": 26.248592376708984
+          },
+          "point_z_mm": {
+            "n": 1380,
+            "mae": 35.869503917555875,
+            "p95": 184.63034057617188,
+            "max": 211.37022399902344
+          },
+          "equiv_normal_N": {
+            "n": 1388,
+            "mae": 0.6332811289851893,
+            "p95": 2.6345906257629395,
+            "max": 8.711664199829102
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 1214,
+            "mae": 0.003062275921100447,
+            "p95": 0.014469089917838573,
+            "max": 0.03363305330276489
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 1214,
+            "mae": 0.04156472417276623,
+            "p95": 0.10841938108205795,
+            "max": 0.2221156805753708
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 1214,
+            "mae": 0.019430246569398065,
+            "p95": 0.045838888734579086,
+            "max": 0.2281808704137802
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 1214,
+            "mae": 4.36298070634413,
+            "p95": 10.246054649353027,
+            "max": 54.89131164550781
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 1214,
+            "mae": 4.286960213992874,
+            "p95": 11.305334091186523,
+            "max": 26.248592376708984
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 1214,
+            "mae": 15.492677529129205,
+            "p95": 40.388084411621094,
+            "max": 93.14906311035156
+          }
+        },
+        "original_actor_seen": {
+          "contact": {
+            "n": 113678,
+            "mae": 0.0035275075212442162,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "force_BW": {
+            "n": 1388,
+            "mae": 0.0019447996740038869,
+            "p95": 0.008045440539717674,
+            "max": 0.02796531841158867
+          },
+          "dir_x": {
+            "n": 1380,
+            "mae": 0.12266338160936384,
+            "p95": 0.9991528987884521,
+            "max": 0.9999899864196777
+          },
+          "dir_y": {
+            "n": 1380,
+            "mae": 0.04198834697232561,
+            "p95": 0.10876015573740005,
+            "max": 0.2344438135623932
+          },
+          "dir_z": {
+            "n": 1380,
+            "mae": 0.022180838543220265,
+            "p95": 0.05454979091882706,
+            "max": 0.25361207127571106
+          },
+          "point_x_mm": {
+            "n": 1380,
+            "mae": 16.114131152673043,
+            "p95": 95.66053009033203,
+            "max": 149.8922119140625
+          },
+          "point_y_mm": {
+            "n": 1380,
+            "mae": 4.995614646276648,
+            "p95": 12.735441207885742,
+            "max": 27.89974021911621
+          },
+          "point_z_mm": {
+            "n": 1380,
+            "mae": 36.029461361791775,
+            "p95": 184.642822265625,
+            "max": 211.39810180664062
+          },
+          "equiv_normal_N": {
+            "n": 1388,
+            "mae": 0.6360984637213419,
+            "p95": 2.6314752101898193,
+            "max": 9.146800994873047
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 1214,
+            "mae": 0.0031234018590540627,
+            "p95": 0.015062632970511913,
+            "max": 0.03664052486419678
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 1214,
+            "mae": 0.042159395830079,
+            "p95": 0.10874150693416595,
+            "max": 0.22330163419246674
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 1214,
+            "mae": 0.02087831746022941,
+            "p95": 0.04952628165483475,
+            "max": 0.2377682328224182
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 1214,
+            "mae": 5.14024529528775,
+            "p95": 11.807923316955566,
+            "max": 51.605770111083984
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 1214,
+            "mae": 4.935831821167648,
+            "p95": 12.371888160705566,
+            "max": 27.89974021911621
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 1214,
+            "mae": 15.66766248238342,
+            "p95": 40.43838119506836,
+            "max": 92.04411315917969
+          }
+        },
+        "difference_original_actor_seen_and_clean": {
+          "contact": {
+            "n": 113678,
+            "mae": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "force_BW": {
+            "n": 1388,
+            "mae": 0.00011460696144421352,
+            "p95": 0.0002533913648221642,
+            "max": 0.0013303831219673157
+          },
+          "dir_x": {
+            "n": 1380,
+            "mae": 0.0004792734764624333,
+            "p95": 0.0017181426519528031,
+            "max": 0.007465064525604248
+          },
+          "dir_y": {
+            "n": 1380,
+            "mae": 0.006793053998262621,
+            "p95": 0.01699816808104515,
+            "max": 0.026432637125253677
+          },
+          "dir_z": {
+            "n": 1380,
+            "mae": 0.006854041966785123,
+            "p95": 0.017303980886936188,
+            "max": 0.029805202037096024
+          },
+          "point_x_mm": {
+            "n": 1380,
+            "mae": 2.3559356101181197,
+            "p95": 5.724478244781494,
+            "max": 10.165959358215332
+          },
+          "point_y_mm": {
+            "n": 1380,
+            "mae": 2.4039425521616593,
+            "p95": 5.889851093292236,
+            "max": 10.010507583618164
+          },
+          "point_z_mm": {
+            "n": 1380,
+            "mae": 2.4547886876956277,
+            "p95": 6.015494346618652,
+            "max": 13.052284240722656
+          },
+          "equiv_normal_N": {
+            "n": 1388,
+            "mae": 0.037485255233713904,
+            "p95": 0.08287838846445084,
+            "max": 0.43513718247413635
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 1380,
+            "mae": 0.0004792734764624333,
+            "p95": 0.0017181426519528031,
+            "max": 0.007465064525604248
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 1380,
+            "mae": 0.006793053998262621,
+            "p95": 0.01699816808104515,
+            "max": 0.026432637125253677
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 1380,
+            "mae": 0.006854041966785123,
+            "p95": 0.017303980886936188,
+            "max": 0.029805202037096024
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 1380,
+            "mae": 2.3559356101181197,
+            "p95": 5.724478244781494,
+            "max": 10.165959358215332
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 1380,
+            "mae": 2.4039425521616593,
+            "p95": 5.889851093292236,
+            "max": 10.010507583618164
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 1380,
+            "mae": 2.4547886876956277,
+            "p95": 6.015494346618652,
+            "max": 13.052284240722656
+          }
+        },
+        "equiv_force_N": {
+          "n": 113678,
+          "mae": 0.04908212348806982,
+          "p95": 0.0,
+          "max": 29.84324073791504
+        },
+        "part_parity": 0.0,
+        "physical_force_peak_per_episode_N": {
+          "n": 200,
+          "mae": 74.70889455795287,
+          "p95": 134.98892211914062,
+          "max": 198.04025268554688
+        },
+        "point_3d_mm_on_common_valid": {
+          "n": 1214,
+          "mae": 18.057208076684045,
+          "p95": 47.483619689941406,
+          "max": 93.32404327392578
+        },
+        "dir_angle_deg_on_common_valid": {
+          "n": 1214,
+          "mae": 2.9037281485363424,
+          "p95": 7.116825103759766,
+          "max": 13.507625579833984
+        }
+      },
+      "dry": {
+        "counts": {
+          "valid": 55752,
+          "on": 0,
+          "off": 55752,
+          "first_contact": 0,
+          "miss": 0,
+          "first_miss": 0,
+          "false": 2,
+          "true_geom": 0,
+          "pred_geom_missing": 0,
+          "over10_equiv": 0,
+          "over10_episodes": 0,
+          "contact_episodes": 0,
+          "episodes_with_valid": 200
+        },
+        "count200": {
+          "episodes": 200,
+          "raw_valid_frames": 55752,
+          "valid_frames": 55752,
+          "episodes_hit_over200": 0,
+          "cut_over200_frames": 0,
+          "dry": true,
+          "source_sha": "dafdcaf9953b2b674341e101a5d616d1b06349c49069a2a37ff859eeef2666b8"
+        },
+        "main_clean": {
+          "contact": {
+            "n": 55752,
+            "mae": 3.587315253264457e-05,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "force_BW": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "equiv_normal_N": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          }
+        },
+        "original_actor_seen": {
+          "contact": {
+            "n": 55752,
+            "mae": 3.587315253264457e-05,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "force_BW": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "equiv_normal_N": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          }
+        },
+        "difference_original_actor_seen_and_clean": {
+          "contact": {
+            "n": 55752,
+            "mae": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "force_BW": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "equiv_normal_N": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          }
+        },
+        "equiv_force_N": {
+          "n": 55752,
+          "mae": 9.980672468737459e-05,
+          "p95": 0.0,
+          "max": 2.847283363342285
+        },
+        "part_parity": 0.0,
+        "physical_force_peak_per_episode_N": {
+          "n": 200,
+          "mae": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "point_3d_mm_on_common_valid": {
+          "n": 0,
+          "mae": null,
+          "p95": null,
+          "max": null
+        },
+        "dir_angle_deg_on_common_valid": {
+          "n": 0,
+          "mae": null,
+          "p95": null,
+          "max": null
+        }
+      }
+    },
+    "B2": {
+      "grade": "B2",
+      "seed": 2630102,
+      "n_pairs": 200,
+      "pair_jointly_valid_frames": 51421,
+      "wet": {
+        "counts": {
+          "valid": 115809,
+          "on": 1464,
+          "off": 114345,
+          "first_contact": 376,
+          "miss": 64,
+          "first_miss": 8,
+          "false": 106,
+          "true_geom": 1463,
+          "pred_geom_missing": 89,
+          "over10_equiv": 0,
+          "over10_episodes": 0,
+          "contact_episodes": 197,
+          "episodes_with_valid": 200
+        },
+        "count200": {
+          "episodes": 200,
+          "raw_valid_frames": 116146,
+          "valid_frames": 115809,
+          "episodes_hit_over200": 1,
+          "cut_over200_frames": 337,
+          "dry": false,
+          "source_sha": "57d9fdf0820832981c740190c102305995bb47d8e03a5f5efb3c152df1e596f9"
+        },
+        "main_clean": {
+          "contact": {
+            "n": 115809,
+            "mae": 0.0014679342710842854,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "force_BW": {
+            "n": 1464,
+            "mae": 0.0014787215543554618,
+            "p95": 0.005322306416928768,
+            "max": 0.012884961441159248
+          },
+          "dir_x": {
+            "n": 1463,
+            "mae": 0.06184625328198248,
+            "p95": 0.9979076385498047,
+            "max": 0.9999728798866272
+          },
+          "dir_y": {
+            "n": 1463,
+            "mae": 0.028174661496303714,
+            "p95": 0.07885264605283737,
+            "max": 0.1991724967956543
+          },
+          "dir_z": {
+            "n": 1463,
+            "mae": 0.016696711954283808,
+            "p95": 0.04524974152445793,
+            "max": 0.14190207421779633
+          },
+          "point_x_mm": {
+            "n": 1463,
+            "mae": 8.9264458457819,
+            "p95": 92.07447814941406,
+            "max": 122.55245971679688
+          },
+          "point_y_mm": {
+            "n": 1463,
+            "mae": 3.3302319060644403,
+            "p95": 8.642608642578125,
+            "max": 20.379980087280273
+          },
+          "point_z_mm": {
+            "n": 1463,
+            "mae": 24.58040020209995,
+            "p95": 182.8817138671875,
+            "max": 201.72213745117188
+          },
+          "equiv_normal_N": {
+            "n": 1464,
+            "mae": 0.4836552174576275,
+            "p95": 1.7408019304275513,
+            "max": 4.214369297027588
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 1374,
+            "mae": 0.0011939402056920304,
+            "p95": 0.0036232382990419865,
+            "max": 0.025617241859436035
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 1374,
+            "mae": 0.027843810792970356,
+            "p95": 0.0761648565530777,
+            "max": 0.1991724967956543
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 1374,
+            "mae": 0.015855575293826828,
+            "p95": 0.041172001510858536,
+            "max": 0.13896705210208893
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 1374,
+            "mae": 3.2150161930914356,
+            "p95": 8.053629875183105,
+            "max": 37.17496871948242
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 1374,
+            "mae": 3.3021922017443583,
+            "p95": 8.596986770629883,
+            "max": 20.379980087280273
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 1374,
+            "mae": 14.163795098987729,
+            "p95": 37.50379943847656,
+            "max": 73.75959014892578
+          }
+        },
+        "original_actor_seen": {
+          "contact": {
+            "n": 115809,
+            "mae": 0.0014679342710842854,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "force_BW": {
+            "n": 1464,
+            "mae": 0.0014826553928426625,
+            "p95": 0.005194704048335552,
+            "max": 0.01308891735970974
+          },
+          "dir_x": {
+            "n": 1463,
+            "mae": 0.061932768588675594,
+            "p95": 0.9977375268936157,
+            "max": 0.9999857544898987
+          },
+          "dir_y": {
+            "n": 1463,
+            "mae": 0.029275926149969694,
+            "p95": 0.08358458429574966,
+            "max": 0.20531143248081207
+          },
+          "dir_z": {
+            "n": 1463,
+            "mae": 0.018093534366060822,
+            "p95": 0.0469495952129364,
+            "max": 0.14735552668571472
+          },
+          "point_x_mm": {
+            "n": 1463,
+            "mae": 9.713080830632704,
+            "p95": 90.69871520996094,
+            "max": 123.09794616699219
+          },
+          "point_y_mm": {
+            "n": 1463,
+            "mae": 4.18369788766004,
+            "p95": 10.384032249450684,
+            "max": 22.361047744750977
+          },
+          "point_z_mm": {
+            "n": 1463,
+            "mae": 24.746974462527408,
+            "p95": 181.67413330078125,
+            "max": 197.6700897216797
+          },
+          "equiv_normal_N": {
+            "n": 1464,
+            "mae": 0.48494188348459566,
+            "p95": 1.699066162109375,
+            "max": 4.281078338623047
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 1374,
+            "mae": 0.001292267871215354,
+            "p95": 0.004152941517531872,
+            "max": 0.02897357940673828
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 1374,
+            "mae": 0.02898310778536827,
+            "p95": 0.08186982572078705,
+            "max": 0.20531143248081207
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 1374,
+            "mae": 0.01726956776744851,
+            "p95": 0.043435998260974884,
+            "max": 0.14003048837184906
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 1374,
+            "mae": 4.034019378682238,
+            "p95": 9.927619934082031,
+            "max": 37.41362762451172
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 1374,
+            "mae": 4.161067134204552,
+            "p95": 10.32434368133545,
+            "max": 22.361047744750977
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 1374,
+            "mae": 14.358933105739444,
+            "p95": 37.638423919677734,
+            "max": 73.5034408569336
+          }
+        },
+        "difference_original_actor_seen_and_clean": {
+          "contact": {
+            "n": 115809,
+            "mae": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "force_BW": {
+            "n": 1464,
+            "mae": 0.00012444411251755035,
+            "p95": 0.00027822121046483517,
+            "max": 0.0005479194223880768
+          },
+          "dir_x": {
+            "n": 1463,
+            "mae": 0.0003559652127717671,
+            "p95": 0.001077842665836215,
+            "max": 0.004702627658843994
+          },
+          "dir_y": {
+            "n": 1463,
+            "mae": 0.006967787638813339,
+            "p95": 0.017353957518935204,
+            "max": 0.02960575930774212
+          },
+          "dir_z": {
+            "n": 1463,
+            "mae": 0.006754471596966352,
+            "p95": 0.016764165833592415,
+            "max": 0.029016215354204178
+          },
+          "point_x_mm": {
+            "n": 1463,
+            "mae": 2.379661682934608,
+            "p95": 5.882705211639404,
+            "max": 10.95561695098877
+          },
+          "point_y_mm": {
+            "n": 1463,
+            "mae": 2.401804070243063,
+            "p95": 5.931387424468994,
+            "max": 10.365069389343262
+          },
+          "point_z_mm": {
+            "n": 1463,
+            "mae": 2.3735729677581006,
+            "p95": 5.752122402191162,
+            "max": 10.865673065185547
+          },
+          "equiv_normal_N": {
+            "n": 1464,
+            "mae": 0.040702757125781135,
+            "p95": 0.09099964797496796,
+            "max": 0.17921161651611328
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 1463,
+            "mae": 0.0003559652127717671,
+            "p95": 0.001077842665836215,
+            "max": 0.004702627658843994
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 1463,
+            "mae": 0.006967787638813339,
+            "p95": 0.017353957518935204,
+            "max": 0.02960575930774212
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 1463,
+            "mae": 0.006754471596966352,
+            "p95": 0.016764165833592415,
+            "max": 0.029016215354204178
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 1463,
+            "mae": 2.379661682934608,
+            "p95": 5.882705211639404,
+            "max": 10.95561695098877
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 1463,
+            "mae": 2.401804070243063,
+            "p95": 5.931387424468994,
+            "max": 10.365069389343262
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 1463,
+            "mae": 2.3735729677581006,
+            "p95": 5.752122402191162,
+            "max": 10.865673065185547
+          }
+        },
+        "equiv_force_N": {
+          "n": 115809,
+          "mae": 0.05094631030601147,
+          "p95": 0.0,
+          "max": 9.81786060333252
+        },
+        "part_parity": 0.0,
+        "physical_force_peak_per_episode_N": {
+          "n": 200,
+          "mae": 83.81926164627075,
+          "p95": 128.75477600097656,
+          "max": 176.72467041015625
+        },
+        "point_3d_mm_on_common_valid": {
+          "n": 1374,
+          "mae": 15.839208820284368,
+          "p95": 38.894561767578125,
+          "max": 75.30577850341797
+        },
+        "dir_angle_deg_on_common_valid": {
+          "n": 1374,
+          "mae": 2.024649488423806,
+          "p95": 4.716670513153076,
+          "max": 11.613531112670898
+        }
+      },
+      "dry": {
+        "counts": {
+          "valid": 51463,
+          "on": 0,
+          "off": 51463,
+          "first_contact": 0,
+          "miss": 0,
+          "first_miss": 0,
+          "false": 11,
+          "true_geom": 0,
+          "pred_geom_missing": 0,
+          "over10_equiv": 0,
+          "over10_episodes": 0,
+          "contact_episodes": 0,
+          "episodes_with_valid": 200
+        },
+        "count200": {
+          "episodes": 200,
+          "raw_valid_frames": 51463,
+          "valid_frames": 51463,
+          "episodes_hit_over200": 0,
+          "cut_over200_frames": 0,
+          "dry": true,
+          "source_sha": "4350701e874ac6ea2b7dd0b2b4905311b543fc10601db18474e107e91952523c"
+        },
+        "main_clean": {
+          "contact": {
+            "n": 51463,
+            "mae": 0.00021374579795192661,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "force_BW": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "equiv_normal_N": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          }
+        },
+        "original_actor_seen": {
+          "contact": {
+            "n": 51463,
+            "mae": 0.00021374579795192661,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "force_BW": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "equiv_normal_N": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          }
+        },
+        "difference_original_actor_seen_and_clean": {
+          "contact": {
+            "n": 51463,
+            "mae": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "force_BW": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "equiv_normal_N": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          }
+        },
+        "equiv_force_N": {
+          "n": 51463,
+          "mae": 0.0005586405448823882,
+          "p95": 0.0,
+          "max": 3.07527756690979
+        },
+        "part_parity": 0.0,
+        "physical_force_peak_per_episode_N": {
+          "n": 200,
+          "mae": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "point_3d_mm_on_common_valid": {
+          "n": 0,
+          "mae": null,
+          "p95": null,
+          "max": null
+        },
+        "dir_angle_deg_on_common_valid": {
+          "n": 0,
+          "mae": null,
+          "p95": null,
+          "max": null
+        }
+      }
+    },
+    "C": {
+      "grade": "C",
+      "seed": 2630103,
+      "n_pairs": 200,
+      "pair_jointly_valid_frames": 42044,
+      "wet": {
+        "counts": {
+          "valid": 117660,
+          "on": 2280,
+          "off": 115380,
+          "first_contact": 198,
+          "miss": 22,
+          "first_miss": 0,
+          "false": 37,
+          "true_geom": 2280,
+          "pred_geom_missing": 35,
+          "over10_equiv": 44,
+          "over10_episodes": 33,
+          "contact_episodes": 197,
+          "episodes_with_valid": 200
+        },
+        "count200": {
+          "episodes": 200,
+          "raw_valid_frames": 117674,
+          "valid_frames": 117660,
+          "episodes_hit_over200": 1,
+          "cut_over200_frames": 14,
+          "dry": false,
+          "source_sha": "01e44ae54f04de46dae8fc2b9c18079a74b7500251934e7c5cb59416bca1239a"
+        },
+        "main_clean": {
+          "contact": {
+            "n": 117660,
+            "mae": 0.0005014448410674826,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "force_BW": {
+            "n": 2280,
+            "mae": 0.0015141621552685505,
+            "p95": 0.0042234561406075954,
+            "max": 0.013882757164537907
+          },
+          "dir_x": {
+            "n": 2280,
+            "mae": 0.015925148809165287,
+            "p95": 0.002165398094803095,
+            "max": 0.999957799911499
+          },
+          "dir_y": {
+            "n": 2280,
+            "mae": 0.021228917197272254,
+            "p95": 0.05253780633211136,
+            "max": 0.10168106853961945
+          },
+          "dir_z": {
+            "n": 2280,
+            "mae": 0.014967509150492811,
+            "p95": 0.03760388866066933,
+            "max": 0.06968365609645844
+          },
+          "point_x_mm": {
+            "n": 2280,
+            "mae": 4.080646525663242,
+            "p95": 7.018076419830322,
+            "max": 100.9300308227539
+          },
+          "point_y_mm": {
+            "n": 2280,
+            "mae": 2.6481881147708024,
+            "p95": 6.574118137359619,
+            "max": 11.946950912475586
+          },
+          "point_z_mm": {
+            "n": 2280,
+            "mae": 15.193283839131656,
+            "p95": 36.24406051635742,
+            "max": 187.7008056640625
+          },
+          "equiv_normal_N": {
+            "n": 2280,
+            "mae": 0.49524700790660287,
+            "p95": 1.3813936710357666,
+            "max": 4.540725231170654
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 2245,
+            "mae": 0.000594019066782996,
+            "p95": 0.0018600702751427889,
+            "max": 0.005744993686676025
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 2245,
+            "mae": 0.021162550514880234,
+            "p95": 0.05241173878312111,
+            "max": 0.10168106853961945
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 2245,
+            "mae": 0.014944571422795165,
+            "p95": 0.03732544928789139,
+            "max": 0.06968365609645844
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 2245,
+            "mae": 2.6627734287278955,
+            "p95": 6.5643815994262695,
+            "max": 13.132497787475586
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 2245,
+            "mae": 2.6407974472323343,
+            "p95": 6.54811954498291,
+            "max": 11.946950912475586
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 2245,
+            "mae": 12.566779375129395,
+            "p95": 33.027557373046875,
+            "max": 85.99586486816406
+          }
+        },
+        "original_actor_seen": {
+          "contact": {
+            "n": 117660,
+            "mae": 0.0005014448410674826,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "force_BW": {
+            "n": 2280,
+            "mae": 0.001518222630399753,
+            "p95": 0.0043634818866848946,
+            "max": 0.013669895939528942
+          },
+          "dir_x": {
+            "n": 2280,
+            "mae": 0.015978088870383145,
+            "p95": 0.0024394006468355656,
+            "max": 0.9999882578849792
+          },
+          "dir_y": {
+            "n": 2280,
+            "mae": 0.022497699603340342,
+            "p95": 0.055065810680389404,
+            "max": 0.10065191984176636
+          },
+          "dir_z": {
+            "n": 2280,
+            "mae": 0.016421451787053294,
+            "p95": 0.04032611846923828,
+            "max": 0.0786273181438446
+          },
+          "point_x_mm": {
+            "n": 2280,
+            "mae": 5.058561119803211,
+            "p95": 9.503662109375,
+            "max": 101.57994842529297
+          },
+          "point_y_mm": {
+            "n": 2280,
+            "mae": 3.5609305356400447,
+            "p95": 8.851009368896484,
+            "max": 16.83416748046875
+          },
+          "point_z_mm": {
+            "n": 2280,
+            "mae": 15.451832915973245,
+            "p95": 36.35758972167969,
+            "max": 190.76400756835938
+          },
+          "equiv_normal_N": {
+            "n": 2280,
+            "mae": 0.4965750941218223,
+            "p95": 1.4271928071975708,
+            "max": 4.471103191375732
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 2245,
+            "mae": 0.0006497088944195108,
+            "p95": 0.0019955397583544254,
+            "max": 0.006515324115753174
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 2245,
+            "mae": 0.022429016278071416,
+            "p95": 0.054995097219944,
+            "max": 0.10065191984176636
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 2245,
+            "mae": 0.01638636793807732,
+            "p95": 0.04025433212518692,
+            "max": 0.0786273181438446
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 2245,
+            "mae": 3.6472254650098974,
+            "p95": 8.921229362487793,
+            "max": 16.857065200805664
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 2245,
+            "mae": 3.5668387355328535,
+            "p95": 8.855690956115723,
+            "max": 16.83416748046875
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 2245,
+            "mae": 12.819667308898705,
+            "p95": 33.79402542114258,
+            "max": 85.72228240966797
+          }
+        },
+        "difference_original_actor_seen_and_clean": {
+          "contact": {
+            "n": 117660,
+            "mae": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "force_BW": {
+            "n": 2280,
+            "mae": 0.0001835936122868014,
+            "p95": 0.00042503923759795725,
+            "max": 0.0006137583404779434
+          },
+          "dir_x": {
+            "n": 2280,
+            "mae": 0.0002504526523121616,
+            "p95": 0.0007792740943841636,
+            "max": 0.00186997652053833
+          },
+          "dir_y": {
+            "n": 2280,
+            "mae": 0.006867047351321768,
+            "p95": 0.016939537599682808,
+            "max": 0.030776623636484146
+          },
+          "dir_z": {
+            "n": 2280,
+            "mae": 0.006686816928017754,
+            "p95": 0.01649572141468525,
+            "max": 0.03030535578727722
+          },
+          "point_x_mm": {
+            "n": 2280,
+            "mae": 2.400221011121022,
+            "p95": 5.819822788238525,
+            "max": 12.621932029724121
+          },
+          "point_y_mm": {
+            "n": 2280,
+            "mae": 2.3838690829875864,
+            "p95": 5.846898078918457,
+            "max": 10.133016586303711
+          },
+          "point_z_mm": {
+            "n": 2280,
+            "mae": 2.353617296041104,
+            "p95": 5.7786126136779785,
+            "max": 11.951581001281738
+          },
+          "equiv_normal_N": {
+            "n": 2280,
+            "mae": 0.060049174357986325,
+            "p95": 0.1390203833580017,
+            "max": 0.20074598491191864
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 2280,
+            "mae": 0.0002504526523121616,
+            "p95": 0.0007792740943841636,
+            "max": 0.00186997652053833
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 2280,
+            "mae": 0.006867047351321768,
+            "p95": 0.016939537599682808,
+            "max": 0.030776623636484146
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 2280,
+            "mae": 0.006686816928017754,
+            "p95": 0.01649572141468525,
+            "max": 0.03030535578727722
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 2280,
+            "mae": 2.400221011121022,
+            "p95": 5.819822788238525,
+            "max": 12.621932029724121
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 2280,
+            "mae": 2.3838690829875864,
+            "p95": 5.846898078918457,
+            "max": 10.133016586303711
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 2280,
+            "mae": 2.353617296041104,
+            "p95": 5.7786126136779785,
+            "max": 11.951581001281738
+          }
+        },
+        "equiv_force_N": {
+          "n": 117660,
+          "mae": 0.11322899715806804,
+          "p95": 0.0,
+          "max": 11.964384078979492
+        },
+        "part_parity": 0.0,
+        "physical_force_peak_per_episode_N": {
+          "n": 200,
+          "mae": 112.800744972229,
+          "p95": 141.00961303710938,
+          "max": 183.9996337890625
+        },
+        "point_3d_mm_on_common_valid": {
+          "n": 2245,
+          "mae": 13.830977703043507,
+          "p95": 33.46277618408203,
+          "max": 86.16548919677734
+        },
+        "dir_angle_deg_on_common_valid": {
+          "n": 2245,
+          "mae": 1.646217462659413,
+          "p95": 3.333078384399414,
+          "max": 5.875308036804199
+        }
+      },
+      "dry": {
+        "counts": {
+          "valid": 42060,
+          "on": 0,
+          "off": 42060,
+          "first_contact": 0,
+          "miss": 0,
+          "first_miss": 0,
+          "false": 17,
+          "true_geom": 0,
+          "pred_geom_missing": 0,
+          "over10_equiv": 0,
+          "over10_episodes": 0,
+          "contact_episodes": 0,
+          "episodes_with_valid": 200
+        },
+        "count200": {
+          "episodes": 200,
+          "raw_valid_frames": 42060,
+          "valid_frames": 42060,
+          "episodes_hit_over200": 0,
+          "cut_over200_frames": 0,
+          "dry": true,
+          "source_sha": "a548c62a962b50d58824c8b08ac27acdab2b8e7965f616a0edc55083061abcf6"
+        },
+        "main_clean": {
+          "contact": {
+            "n": 42060,
+            "mae": 0.0004041844983357109,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "force_BW": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "equiv_normal_N": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          }
+        },
+        "original_actor_seen": {
+          "contact": {
+            "n": 42060,
+            "mae": 0.0004041844983357109,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "force_BW": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "equiv_normal_N": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          }
+        },
+        "difference_original_actor_seen_and_clean": {
+          "contact": {
+            "n": 42060,
+            "mae": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "force_BW": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "equiv_normal_N": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_x_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_y_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "dir_z_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_x_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_y_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          },
+          "point_z_mm_when_prediction_geom_valid": {
+            "n": 0,
+            "mae": null,
+            "p95": null,
+            "max": null
+          }
+        },
+        "equiv_force_N": {
+          "n": 42060,
+          "mae": 0.001109023492108398,
+          "p95": 0.0,
+          "max": 3.796781539916992
+        },
+        "part_parity": 0.0,
+        "physical_force_peak_per_episode_N": {
+          "n": 200,
+          "mae": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "point_3d_mm_on_common_valid": {
+          "n": 0,
+          "mae": null,
+          "p95": null,
+          "max": null
+        },
+        "dir_angle_deg_on_common_valid": {
+          "n": 0,
+          "mae": null,
+          "p95": null,
+          "max": null
+        }
+      }
+    }
+  },
+  "checkpoint_sha": "9d2b07c451876d6cfc62a1b69df540f6415543fd9606fc796722d998c359cfad",
+  "actor_sha": "82ddfe95ee383cd4cf62c65d6f080a46138ad43fbdd92f19e28d9272ea4e0d33",
+  "weight_N": 327.07660302000005,
+  "independent_seed_base": 2630101,
+  "scenario": "shadow current estimate on trajectories controlled by original Actor",
+  "statistics": "mean absolute per-frame errors and P95 of per-frame absolute errors",
+  "max_reference_physical_force_N": 200
+}

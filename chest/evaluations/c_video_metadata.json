@@ -1,0 +1,42 @@
+{
+  "grade": "C",
+  "lane_index_0_based": 146,
+  "selection_seed": 2026120403,
+  "matched_cases": 147,
+  "selection_physical_peak_range_N": [
+    100,
+    200
+  ],
+  "actor_sha": "82ddfe95ee383cd4cf62c65d6f080a46138ad43fbdd92f19e28d9272ea4e0d33",
+  "estimator_sha": "9d2b07c451876d6cfc62a1b69df540f6415543fd9606fc796722d998c359cfad",
+  "trial_seed": 2631303,
+  "side": {
+    "left": "native",
+    "right": "estimated"
+  },
+  "results": {
+    "native": {
+      "steps": 600,
+      "unloaded": true,
+      "stood_12s": true,
+      "fell": false,
+      "peak_N": 144.92100524902344,
+      "unload_time_s": 3.38,
+      "peak_difference_from_saved_eval_N": -0.269989013671875,
+      "force_trace_replay_vs_original_mae_N": 0.0008296107989735901
+    },
+    "estimated": {
+      "steps": 600,
+      "unloaded": true,
+      "stood_12s": true,
+      "fell": false,
+      "peak_N": 144.97740173339844,
+      "unload_time_s": 3.38,
+      "peak_difference_from_saved_eval_N": -0.001678466796875,
+      "force_trace_replay_vs_original_mae_N": 1.883347795228474e-05
+    }
+  },
+  "physics_rerun_for_capture": true,
+  "original_matching_outcome_and_unload_tick_verified": true,
+  "render_uses_only_saved_states": true
+}

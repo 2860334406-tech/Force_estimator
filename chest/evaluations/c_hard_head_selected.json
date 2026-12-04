@@ -1,0 +1,21 @@
+{
+  "selected": 2100,
+  "score": 1.479302892364812,
+  "base_score": 2.2448794885677894,
+  "weight_sha": "9d2b07c451876d6cfc62a1b69df540f6415543fd9606fc796722d998c359cfad",
+  "tcn_sha_in_stage2": "670c5221713d4521a85c75983f732b03233595a54f4ec004427951b6e9fd35bb",
+  "changed_rows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "unchanged_gate_rows": [
+    0,
+    8
+  ],
+  "train_step": 2100
+}

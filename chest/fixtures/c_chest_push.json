@@ -1,0 +1,14 @@
+{
+  "grade": "C",
+  "seed": 2630103,
+  "episode_index_0_based": 183,
+  "packet_slice_0_based": [
+    88,
+    184
+  ],
+  "first_label_open_tick": 108,
+  "first_four_packets_rewarm": true,
+  "comparison_begin_index": 7,
+  "episode_physical_peak_N": 132.38760375976562,
+  "description": "Simulated 5 ms feature packets only, extracted from one frozen-model blind-test episode."
+}
