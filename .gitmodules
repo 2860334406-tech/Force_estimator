@@ -1,0 +1,3 @@
+[submodule "chest/simulation/smp"]
+	path = chest/simulation/smp
+	url = https://github.com/2860334406-tech/Diffusion-based-Motion-Data-Augmentation.git

@@ -6,7 +6,7 @@ Python 3.11 或更新版本。运行时依赖 PyTorch、NumPy，版本范围见 
 
 首次校验建议运行 `python -m unittest discover -s tests -v`。测试对比实际仿真输入的逐拍结果，并检查四帧顺序、状态清零和输入形状。单段回放跳过前 7 拍做参考值对齐，以消除片段开始截掉的历史。
 
-## 历史闭环仿真环境
+## 闭环仿真环境
 
 | 组件 | 版本 |
 | --- | --- |
@@ -17,9 +17,8 @@ Python 3.11 或更新版本。运行时依赖 PyTorch、NumPy，版本范围见 
 | mjlab | 1.6.0 |
 | rsl-rl-lib | 5.5.2 |
 | mujoco-warp | 4.0.1 |
-| Warp（仿真运行时实际导入） | 1.15.0 |
-| warp-lang（基础环境包元数据） | 1.19.0 |
+| warp-lang（仿真运行时） | 1.15.0 |
 
-原环境使用 NVIDIA A100。仿真源树使用项目的 Warp 运行覆盖层，单靠安装上面的包版本不能重建原闭环环境。独立推理与原始评估的依赖层级不同。仿真版本记录见 [requirements-simulation-versions.txt](../requirements-simulation-versions.txt)。
+原环境使用 NVIDIA A100，基础环境内的 Warp 1.19.0 被运行时的 Warp 1.15.0 覆盖。新安装直接选择实际执行的版本。依赖版本见[版本文件](../requirements-simulation-versions.txt)，安装命令和 SMP 子模块见[闭环复现说明](../simulation/README.md)。
 
-原策略为 qc-1/smp 的 EXP-022 胸推策略，原 checkpoint 已放在[策略目录](../policy/)。只运行估计器需要已计算的 139D 特征。用原策略重新闭环还需匹配的 SMP 环境、prior、G1 编译场景和标定文件，可按[策略来源](../policy/README.md)与 [MuJoCo 准备说明](../reproduction/sim/README.md)准备。
+原策略为 qc-1/smp 的 EXP-022 胸推策略，原 checkpoint 在[策略目录](../policy/)。[仿真资产目录](../simulation/assets/)包含 SMP prior、G1 编译特征模型和标定文件。只运行估计器时可直接用已有的 139D 特征。

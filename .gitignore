@@ -18,3 +18,4 @@ outputs/
 !chest/fixtures/c_chest_push.npz
 
 /chest/assets/
+!/chest/simulation/assets/refs.npy

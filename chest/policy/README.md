@@ -11,4 +11,4 @@
 
 每 20 ms，Actor 收到一帧 128D 输入。前 96 维由原策略环境构造，后 32 维为从旧到新的四帧原生格式 8D 接触观测。Actor 使用 checkpoint 自带的归一化，输出 29 个原策略动作坐标，按原环境的关节顺序、动作缩放和控制配置执行。仿真真值 8D 和本体估计 8D 可以在同一接口处互换。
 
-从 [胸部 README](../README.md) 的 CPU 示例开始。重新运行 MuJoCo 闭环还需 SMP 任务环境、SMP prior、编译场景及本体特征预处理。[仿真环境说明](../docs/ENVIRONMENT.md)
+从[胸部 README](../README.md)的 CPU 示例开始。需要在 MuJoCo 里实际执行 Actor 动作时，使用仓库内固定的 SMP 子模块、先验和场景资产。[闭环启动说明](../simulation/README.md)

@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | **胸部估计器** | [推理代码](src/g1_chest_estimator/) · [估计器权重](weights/g1_chest_native8_20261204.pt) | 每控制拍 4×139D 本体特征 → 一帧原生格式 8D 接触观测 |
 | **原 EXP-022 胸推策略** | [策略目录](policy/) · [原策略权重](policy/policy.pt) | 96D 原策略本体观测 + 最近四帧 8D → 29D 关节动作 |
+| **MuJoCo 闭环** | [仿真启动与资产](simulation/) | 真值／估计两路分别控制同一套胸推任务，输出逐回合卸力、跑满、摔倒结果 |
 | 评测和复现 | [评测记录](evaluations/) · [训练与仿真特征](reproduction/) | 逐维误差、闭环配对结果、训练快照与数据口径 |
 
 ## 两个模块怎么接
@@ -40,7 +41,17 @@ python -m unittest discover -s tests -v
 - `replay_packets.py` 只运行估计器。附带的 C 档仿真片段应输出 `frames 96 contact_frames 10 shape (96, 8)`。可传入 `--input <文件.npz>`，文件中的 `packets_5ms` 应为 `[T,4,139]`。用 `--out <文件.npy>` 保存结果。
 - `replay_policy` 继续把估计 8D 历史交给随仓库提供的原 Actor，输出 `frames 96, actor_input (1, 128), action (1, 29)`。样例前 96D 使用零占位，验证维度、权重加载与推理接线。完整动作和实际卸力效果需用原环境的 96D 本体观测运行闭环。
 
-两个命令仅需 PyTorch、NumPy 和附带的文件。完整闭环所需的 SMP 任务环境、prior、编译场景和本体特征构造见[环境说明](docs/ENVIRONMENT.md)。
+两个命令仅需 PyTorch、NumPy 和附带的文件。
+
+## MuJoCo 闭环运行
+
+要让策略在仿真里实际控制机器人，从仓库根目录按[仿真安装步骤](simulation/README.md)拉取固定的 SMP 子模块并安装 CUDA 依赖。场景用的先验、特征模型和标定参考已随本仓库提供。安装后运行：
+
+```bash
+.venv/bin/python chest/simulation/run_closed_loop.py --grade C --n 8 --out outputs/chest_c.json
+```
+
+同一批 8 个初态分别跑原生真值输入和估计输入。可用 `--grade B1` 或 `--grade B2` 切换档位。先查看输出中的卸力、跑满和摔倒次数，再按仿真说明扩到每档 200 对。
 
 ## 接入自己的控制循环
 
