@@ -1,0 +1,408 @@
+{
+  "seed": 804192,
+  "paired": true,
+  "horizon_s": 12,
+  "per_condition": 200,
+  "results": {
+    "0.12": {
+      "left_front": {
+        "truth": {
+          "n": 200,
+          "full": 200,
+          "fall": 0,
+          "self_collision": 0,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 0,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 0,
+            "joint_hard_limit": 0,
+            "nan_or_inf": 0
+          }
+        },
+        "estimate": {
+          "n": 200,
+          "full": 200,
+          "fall": 0,
+          "self_collision": 0,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 0,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 0,
+            "joint_hard_limit": 0,
+            "nan_or_inf": 0
+          }
+        },
+        "truth_only": 0,
+        "estimate_only": 0
+      },
+      "left_back": {
+        "truth": {
+          "n": 200,
+          "full": 199,
+          "fall": 0,
+          "self_collision": 1,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 1,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 0,
+            "joint_hard_limit": 0,
+            "nan_or_inf": 0
+          }
+        },
+        "estimate": {
+          "n": 200,
+          "full": 199,
+          "fall": 0,
+          "self_collision": 1,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 1,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 0,
+            "joint_hard_limit": 0,
+            "nan_or_inf": 0
+          }
+        },
+        "truth_only": 1,
+        "estimate_only": 1
+      },
+      "right_front": {
+        "truth": {
+          "n": 200,
+          "full": 200,
+          "fall": 0,
+          "self_collision": 0,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 0,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 0,
+            "joint_hard_limit": 0,
+            "nan_or_inf": 0
+          }
+        },
+        "estimate": {
+          "n": 200,
+          "full": 199,
+          "fall": 0,
+          "self_collision": 0,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 0,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 1,
+            "joint_hard_limit": 0,
+            "nan_or_inf": 0
+          }
+        },
+        "truth_only": 1,
+        "estimate_only": 0
+      },
+      "right_back": {
+        "truth": {
+          "n": 200,
+          "full": 193,
+          "fall": 0,
+          "self_collision": 7,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 7,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 0,
+            "joint_hard_limit": 1,
+            "nan_or_inf": 0
+          }
+        },
+        "estimate": {
+          "n": 200,
+          "full": 193,
+          "fall": 0,
+          "self_collision": 7,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 7,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 0,
+            "joint_hard_limit": 0,
+            "nan_or_inf": 0
+          }
+        },
+        "truth_only": 2,
+        "estimate_only": 2
+      },
+      "all": {
+        "truth": {
+          "n": 800,
+          "full": 792,
+          "fall": 0,
+          "self_collision": 8,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 8,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 0,
+            "joint_hard_limit": 1,
+            "nan_or_inf": 0
+          }
+        },
+        "estimate": {
+          "n": 800,
+          "full": 791,
+          "fall": 0,
+          "self_collision": 8,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 8,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 1,
+            "joint_hard_limit": 0,
+            "nan_or_inf": 0
+          }
+        },
+        "truth_only": 4,
+        "estimate_only": 3
+      }
+    },
+    "0.15": {
+      "left_front": {
+        "truth": {
+          "n": 200,
+          "full": 200,
+          "fall": 0,
+          "self_collision": 0,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 0,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 0,
+            "joint_hard_limit": 0,
+            "nan_or_inf": 0
+          }
+        },
+        "estimate": {
+          "n": 200,
+          "full": 200,
+          "fall": 0,
+          "self_collision": 0,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 0,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 0,
+            "joint_hard_limit": 0,
+            "nan_or_inf": 0
+          }
+        },
+        "truth_only": 0,
+        "estimate_only": 0
+      },
+      "left_back": {
+        "truth": {
+          "n": 200,
+          "full": 197,
+          "fall": 0,
+          "self_collision": 3,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 3,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 0,
+            "joint_hard_limit": 0,
+            "nan_or_inf": 0
+          }
+        },
+        "estimate": {
+          "n": 200,
+          "full": 196,
+          "fall": 0,
+          "self_collision": 3,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 3,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 1,
+            "joint_hard_limit": 0,
+            "nan_or_inf": 0
+          }
+        },
+        "truth_only": 4,
+        "estimate_only": 3
+      },
+      "right_front": {
+        "truth": {
+          "n": 200,
+          "full": 197,
+          "fall": 0,
+          "self_collision": 1,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 1,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 2,
+            "joint_hard_limit": 0,
+            "nan_or_inf": 0
+          }
+        },
+        "estimate": {
+          "n": 200,
+          "full": 197,
+          "fall": 0,
+          "self_collision": 0,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 0,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 3,
+            "joint_hard_limit": 0,
+            "nan_or_inf": 0
+          }
+        },
+        "truth_only": 0,
+        "estimate_only": 0
+      },
+      "right_back": {
+        "truth": {
+          "n": 200,
+          "full": 168,
+          "fall": 0,
+          "self_collision": 31,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 31,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 0,
+            "joint_hard_limit": 1,
+            "nan_or_inf": 0
+          }
+        },
+        "estimate": {
+          "n": 200,
+          "full": 172,
+          "fall": 0,
+          "self_collision": 28,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 28,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 0,
+            "joint_hard_limit": 1,
+            "nan_or_inf": 0
+          }
+        },
+        "truth_only": 1,
+        "estimate_only": 5
+      },
+      "all": {
+        "truth": {
+          "n": 800,
+          "full": 762,
+          "fall": 0,
+          "self_collision": 35,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 35,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 2,
+            "joint_hard_limit": 1,
+            "nan_or_inf": 0
+          }
+        },
+        "estimate": {
+          "n": 800,
+          "full": 765,
+          "fall": 0,
+          "self_collision": 31,
+          "term_counts": {
+            "time_out": 0,
+            "self_collision": 31,
+            "nonfoot_ground": 0,
+            "root_height": 0,
+            "torso_tilt": 0,
+            "workspace": 4,
+            "joint_hard_limit": 1,
+            "nan_or_inf": 0
+          }
+        },
+        "truth_only": 5,
+        "estimate_only": 8
+      }
+    }
+  },
+  "total": {
+    "truth": {
+      "n": 1600,
+      "full": 1554,
+      "fall": 0,
+      "self_collision": 43,
+      "term_counts": {
+        "time_out": 0,
+        "self_collision": 43,
+        "nonfoot_ground": 0,
+        "root_height": 0,
+        "torso_tilt": 0,
+        "workspace": 2,
+        "joint_hard_limit": 2,
+        "nan_or_inf": 0
+      }
+    },
+    "estimate": {
+      "n": 1600,
+      "full": 1556,
+      "fall": 0,
+      "self_collision": 39,
+      "term_counts": {
+        "time_out": 0,
+        "self_collision": 39,
+        "nonfoot_ground": 0,
+        "root_height": 0,
+        "torso_tilt": 0,
+        "workspace": 5,
+        "joint_hard_limit": 1,
+        "nan_or_inf": 0
+      }
+    },
+    "truth_only": 9,
+    "estimate_only": 11
+  }
+}

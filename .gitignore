@@ -19,3 +19,6 @@ outputs/
 
 /chest/assets/
 !/chest/simulation/assets/refs.npy
+
+# Shoulder release fixture
+!shoulder/fixtures/shoulder_ball_015.npz

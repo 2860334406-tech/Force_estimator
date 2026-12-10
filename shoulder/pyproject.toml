@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "g1-shoulder-estimator"
+version = "1.0.0"
+description = "Unitree G1 shoulder contact and route estimator for EXP-079"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.9,<2.12", "numpy>=1.26,<3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
