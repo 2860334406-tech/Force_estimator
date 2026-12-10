@@ -22,4 +22,4 @@ Python 3.11 或更新版本。运行时依赖 PyTorch、NumPy，版本范围见 
 
 原环境使用 NVIDIA A100。仿真源树使用项目的 Warp 运行覆盖层，单靠安装上面的包版本不能重建原闭环环境。独立推理与原始评估的依赖层级不同。仿真版本记录见 [requirements-simulation-versions.txt](../requirements-simulation-versions.txt)。
 
-原策略为 qc-1/smp 的 EXP-022 胸推策略。仓库不重复分发原 Actor、SMP prior 或 G1 编译场景。运行时只需已计算的 139D 特征，重新采样、训练或闭环才需要相应仿真资产。接口预处理器和资产校验见 [MuJoCo 准备说明](../reproduction/sim/README.md)。
+原策略为 qc-1/smp 的 EXP-022 胸推策略，原 checkpoint 已放在[策略目录](../policy/)。只运行估计器需要已计算的 139D 特征。用原策略重新闭环还需匹配的 SMP 环境、prior、G1 编译场景和标定文件，可按[策略来源](../policy/README.md)与 [MuJoCo 准备说明](../reproduction/sim/README.md)准备。

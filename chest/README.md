@@ -1,6 +1,14 @@
-# G1 胸部力估计器 · 原生 8D
+# G1 胸部力估计器与胸推跟踪策略
 
-这是 **胸部专用** 权重，面向 Unitree G1 的正向胸推。B1、B2、C 使用同一个模型。肩部、腿部、斜推、多点接触和全身不属于这版权重的验证范围。
+这里同时提供胸部力估计器和原 EXP-022 胸推跟踪／卸力策略。估计器从机器人本体历史重建接触观测，策略用接触历史和本体观测生成关节动作。B1、B2、C 三档共用同一个估计器和同一个 Actor。验证场景为 Unitree G1 正向胸推仿真。
+
+| 模块 | 代码和权重 | 输入 → 输出 |
+| --- | --- | --- |
+| **胸部估计器** | [推理代码](src/g1_chest_estimator/) · [估计器权重](weights/g1_chest_native8_20261204.pt) | 每控制拍 4×139D 本体特征 → 一帧原生格式 8D 接触观测 |
+| **原 EXP-022 胸推策略** | [策略目录](policy/) · [原策略权重](policy/policy.pt) | 96D 原策略本体观测 + 最近四帧 8D → 29D 关节动作 |
+| 评测和复现 | [评测记录](evaluations/) · [训练与仿真特征](reproduction/) | 逐维误差、闭环配对结果、训练快照与数据口径 |
+
+## 两个模块怎么接
 
 ```text
 已完成的本体采样 20 × 139D（每个子步 5 ms）
@@ -9,43 +17,49 @@
     → 一帧 16D
     → 带历史状态的共享力头
     → 最新原生 8D（每 20 ms）
-    → 最近四帧 8D + 原 96D 本体观测 → EXP-022 Actor
+    → 原 96D 本体观测 + 最近四帧 8D → EXP-022 Actor → 29D 动作
 ```
 
-上图末行表示两部分共同构成策略输入。**实际拼接顺序是 96D 本体在前，四帧 8D 在后，接触历史从旧到新。** 不在线调用 T1，不再套旧适配器或加一层 EMA。16D 不逐维赋予物理含义。
+接触历史从旧到新。16D 是估计器内部潜变量，T1 只用于训练。力头直接发布与原策略接口一致的 8D，Actor 按原 checkpoint 的统计量归一化完整 128D 输入。
 
-## 下载与快速运行
+## CPU 快速体验
 
-- [最新版胸部权重](weights/g1_chest_native8_20261204.pt)，保留了本次闭环所用文件的原始字节。
-- SHA-256 `9d2b07c451876d6cfc62a1b69df540f6415543fd9606fc796722d998c359cfad`。
-- 运行样例不需要重新训练、VPS、MuJoCo 或原 Actor 权重。示例输入是随包附带的一段真实仿真特征记录。
-
-从仓库根目录运行以下命令。
+使用 Python 3.11 或更新版本。从仓库根目录运行以下命令。
 
 ```bash
+sha256sum -c chest/SHA256SUMS
 cd chest
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e .
 python examples/replay_packets.py --device cpu
+python -m examples.replay_policy
 python -m unittest discover -s tests -v
 ```
 
-如需指定 CPU 或 CUDA 版 PyTorch，先装相应发行包再安装本目录。版本、已验证平台和仿真依赖见 [环境说明](docs/ENVIRONMENT.md)。
+- `replay_packets.py` 只运行估计器。附带的 C 档仿真片段应输出 `frames 96 contact_frames 10 shape (96, 8)`。可传入 `--input <文件.npz>`，文件中的 `packets_5ms` 应为 `[T,4,139]`。用 `--out <文件.npy>` 保存结果。
+- `replay_policy` 继续把估计 8D 历史交给随仓库提供的原 Actor，输出 `frames 96, actor_input (1, 128), action (1, 29)`。样例前 96D 使用零占位，验证维度、权重加载与推理接线。完整动作和实际卸力效果需用原环境的 96D 本体观测运行闭环。
 
-## 对接原策略
+两个命令仅需 PyTorch、NumPy 和附带的文件。完整闭环所需的 SMP 任务环境、prior、编译场景和本体特征构造见[环境说明](docs/ENVIRONMENT.md)。
+
+## 接入自己的控制循环
+
+下面的 `body_packet`、`body_obs96` 和 `done_mask` 由环境提供。初始化一次后，每完成一个 20 ms 控制拍，给估计器送入刚执行完的四条本体采样。
 
 ```python
 from g1_chest_estimator import ChestEstimator
+from policy.actor import Exp022Actor  # 从 chest/ 运行
 
 estimator = ChestEstimator("weights/g1_chest_native8_20261204.pt",
                            batch_size=num_envs, device=device)
+actor = Exp022Actor("policy/policy.pt").to(device)
 
 # 回合开始或独立重置指定环境时调用 estimator.reset(mask)。
 # 每次执行 1 个 20 ms 控制拍后，把刚完成的 4 个 5 ms 特征送入。
 packet8 = estimator.step(body_packet, terminal=done_mask)  # [B,4,139] -> [B,8]
-actor_obs = estimator.actor_input(body_obs96)              # [B,96] -> [B,128]
-# 下一拍使用 actor_obs 计算动作，Actor 权重与原观测归一化不变。
+actor_obs = estimator.actor_input(body_obs96)             # [B,96] -> [B,128]
+action = actor(actor_obs)                                  # [B,128] -> [B,29]
+# 下一拍按原策略的关节顺序和动作尺度执行 action。
 ```
 
 | 0 基索引 | 通道 | 单位或坐标约定 |
@@ -55,7 +69,7 @@ actor_obs = estimator.actor_input(body_obs96)              # [B,96] -> [B,128]
 | 2–4 | 接触方向 XYZ | 航向系，单位向量。有接触但几何未有效时可为 0 |
 | 5–7 | 作用点 XYZ | 相对基座原点，在根部航向系表达，m |
 
-接触标志关闭时，其余七维清零。接触方向和作用点是**策略接口信号**，不是瞬时三维力、力矩或独立的传感器读数。139D 特征的字段、时间和重置规则见 [接口说明](docs/INTERFACE.md)。
+接触标志关闭时，其余七维清零。力标量是策略接口的滤波法向载荷。原生 8D 按表中的尺度送给 Actor，报告时才把力通道换算成 N。139D 特征的字段、时间和重置规则见[接口说明](docs/INTERFACE.md)。
 
 ## 仿真验证
 
@@ -68,7 +82,7 @@ actor_obs = estimator.actor_input(body_obs96)              # [B,96] -> [B,128]
 | C | 195/200 | 195/200 | 195 → 193 |
 | 合计 | 573/600 | 575/600 | 568 → 564 |
 
-仿真真实接触力判定卸力。卸力成功、跑满和摔倒分别统计。离线评估仍能看到 B1、B2 接触首拍和几何缺失，不应把这版结论外推到全身或真实硬件。
+卸力由仿真真实接触力判定。卸力成功、跑满和摔倒分别统计。旁路评估仍有 B1、B2 接触首拍漏报和几何缺失。表中结果仅覆盖这三档正向胸推仿真。
 
 - [闭环报告](evaluations/closed_loop_report.md) · [逐回合记录](evaluations/closed_loop_episodes.csv)
 - [三档 8D 各维 MAE/P95](evaluations/native8_error_report.md) · [CSV](evaluations/native8_error_200_by_grade.csv)
