@@ -1,0 +1,36 @@
+{
+  "checkpoint_sha256": "750e0eb84087c15ff11042fa48b2a16a46cce96df7b2f70adfae904b414111c0",
+  "paired_lanes": 2200,
+  "new_seeds": {
+    "B1": {
+      "policy": "82ddfe95ee383cd4cf62c65d6f080a46138ad43fbdd92f19e28d9272ea4e0d33",
+      "prior": "2f9682f9d1e3e4a5298576f637736345e69fe9fea510992d4b9f7afd5f430dec",
+      "seed": 12139301,
+      "init": "36c6263b0e28bcd784d016dddab2e775cd9f456fb96d86e3c770d63f6f28ec52",
+      "changed_ticks": 4624,
+      "changed_episodes": 195
+    },
+    "B2": {
+      "policy": "82ddfe95ee383cd4cf62c65d6f080a46138ad43fbdd92f19e28d9272ea4e0d33",
+      "prior": "2f9682f9d1e3e4a5298576f637736345e69fe9fea510992d4b9f7afd5f430dec",
+      "seed": 12139302,
+      "init": "22325d73a87b831a41486b332f029c0da2f5fc1a374d099ce8b52766cd32ed05",
+      "changed_ticks": 3332,
+      "changed_episodes": 188
+    },
+    "C": {
+      "policy": "82ddfe95ee383cd4cf62c65d6f080a46138ad43fbdd92f19e28d9272ea4e0d33",
+      "prior": "2f9682f9d1e3e4a5298576f637736345e69fe9fea510992d4b9f7afd5f430dec",
+      "seed": 12139303,
+      "init": "03f65414b7e32c50a272e6dcf1bf1353a4368fd423cd6bd230e77ec253b73271",
+      "changed_ticks": 3348,
+      "changed_episodes": 193
+    },
+    "S": {
+      "policy": "a0e10956789a90fa293d3f998868f242d5388cd03d655b544b0c0bd7be8f164e",
+      "seed": 12139400,
+      "init": "39dfa2cc50479fbbcbd2154a742740a39ef328520ee869c5ed974e1e1a32cee2",
+      "checks": 600
+    }
+  }
+}

@@ -183,7 +183,10 @@ def summarize(a,terms,mask):
     term=dict(zip(terms,map(int,a['terminated'][mask].sum(0)),strict=True))
     near=np.arange(valid.shape[1])[None,:]>=a['end_tick'][:,None]-11
     selfmask=a['terminated'][:,terms.index('self_collision')][:,None]&near
-    return dict(n=int(mask.sum()),completed=int(a['completed'][mask].sum()),
+    successful = a['hit'] & a['would_unload']
+    return dict(unload_success=int(successful[mask].sum()),
+        unload_success_and_full=int((successful & a['completed'] & mask).sum()),
+        n=int(mask.sum()),completed=int(a['completed'][mask].sum()),
         unload=int(a['would_unload'][mask].sum()),unload_and_full=int((mask&a['completed']&a['would_unload']).sum()),
         hit=int(a['hit'][mask].sum()),terms=term,
         falls=int(a['terminated'][mask][:,[i for i,t in enumerate(terms) if t in FALL]].any(1).sum()),
@@ -202,7 +205,8 @@ def main():
     cli.add_argument('--policy-bundle',type=Path,required=True,
                      help='Authorized qc-1/smp policy/exp079_bounded_reload_v1 checkout with LFS materialized.')
     cli.add_argument('--policy',type=Path,default=HERE/'policy'/'policy.pt')
-    cli.add_argument('--weights',type=Path,default=HERE/'weights'/'g1_shoulder_exp079.pt')
+    cli.add_argument('--estimator', choices=('shoulder', 'fusion'), default='shoulder')
+    cli.add_argument('--weights', type=Path, help='Override the selected checkpoint path')
     cli.add_argument('--per-case',type=int,default=2,help='Number of paired episodes per speed and shoulder side.')
     cli.add_argument('--seed',type=int,default=804192)
     cli.add_argument('--out',type=Path,required=True)
@@ -214,7 +218,16 @@ def main():
     source=bundle/'source'
     policy=args.policy.resolve()
     check(policy,ACTOR_SHA256)
-    check(args.weights,ESTIMATOR_SHA256)
+    if args.estimator == 'fusion':
+        from g1_fused_estimator import CHECKPOINT_SHA256, FusedEstimator
+        estimator_type = FusedEstimator
+        checkpoint_digest = CHECKPOINT_SHA256
+        weights = args.weights or HERE.parent / 'fusion/weights/V2-F-head.pt'
+    else:
+        estimator_type = ShoulderEstimator
+        checkpoint_digest = ESTIMATOR_SHA256
+        weights = args.weights or HERE / 'weights/g1_shoulder_exp079.pt'
+    check(weights, checkpoint_digest)
     path={}
     for key,(filename,digest) in BUNDLE.items():
         check(bundle/filename,digest)
@@ -277,7 +290,7 @@ def main():
                 ball=run.PrescribedBall(env)
                 if arm=='truth': save_ref(cap,env,path,feature_ref)
                 worker=Features(n,feature_ref,args.workers)
-                est=ShoulderEstimator(args.weights,n,env.device)
+                est=estimator_type(weights, n, env.device)
                 portable=Exp079Actor(policy).to(env.device)
                 arr,meta=record(env,vec,actor,cap,ball,worker,est,args.seed,arm,out,portable)
                 terms=meta['active_terminations']
@@ -293,7 +306,7 @@ def main():
     a,b=(packets[m] for m in ARM)
     np.testing.assert_array_equal(a['case'],b['case'])
     assert result['truth']['metadata']['initial_state_sha256']==result['estimate']['metadata']['initial_state_sha256']
-    run.save_json(out/'summary.json',dict(actor_sha256=ACTOR_SHA256,checkpoint_sha256=ESTIMATOR_SHA256,
+    run.save_json(out/'summary.json',dict(actor_sha256=ACTOR_SHA256,checkpoint_sha256=checkpoint_digest,estimator=args.estimator,
                  paired_reset=True,arms=result))
     print('verified paired benchmark',out)
 

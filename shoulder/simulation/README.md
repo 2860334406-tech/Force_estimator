@@ -1,5 +1,7 @@
 # MuJoCo 肩推配对闭环
 
+> 使用共享胸肩模型时，安装融合包并传入 `--estimator fusion`。见[融合版运行命令](../../fusion/simulation.md)。
+
 CPU 样例和权重已经自包含。这里的完整模拟另需 [原 SMP EXP-079 策略包](https://github.com/qc-1/smp/tree/a9a52a6124a4876cdd2033724656fcd420bafdfd/policy/exp079_bounded_reload_v1) 的环境源码和资产，需要上游的读取权限。不要用胸部环境代替。程序不需要原训练服务器或它的路径。
 
 1. 获取上游仓库对应版本。将此策略包内 Git LFS 对象实际拉取到本地。

@@ -1,16 +1,36 @@
 # G1 本体力估计
 
-根据 Unitree G1 的本体观测历史估计接触，供抗扰与卸力策略使用。各部位模型按目录独立维护，权重和输入输出契约分开保存。
+**推荐使用 [V2-F 力头适配版](fusion/README.md)**。胸部和双肩共用[一份估计器权重](fusion/weights/V2-F-head.pt)。模型每 20 ms 读取四个已完成的 5 ms 本体子步，估计接触开关、滤波法向力、方向和作用点，并给出肩部策略所需的两位镜像路由。
 
-| 部位 | 目录 | 当前状态 |
+[CPU 回放](fusion/examples/replay.py) · [输入输出和策略接线](fusion/README.md) · [11 工况闭环结果](fusion/evaluations/README.md) · [MuJoCo 复现](fusion/simulation.md)
+
+## 选择入口
+
+| 用途 | 估计器 | 策略与仿真 |
 | --- | --- | --- |
-| 胸部 | [chest/](chest/) | 正向胸推估计器和原 EXP-022 跟踪／卸力策略，已做仿真闭环对照 |
-| 肩部 | [shoulder/](shoulder/) | 1 kg 恒速球推估计器、原 EXP-079 B2 跟踪／卸力策略、八工况配对闭环 |
-| 腿部 | 预留 `leg/` | 尚未发布 |
-| 全身 | 预留 `whole_body/` | 尚未发布 |
+| 同一模型覆盖胸部、双肩 | [fusion/](fusion/) · V2-F 力头适配版 | 胸部接 EXP-022，肩部接 EXP-079，[两个入口](fusion/simulation.md)均支持 `--estimator fusion` |
+| 复现原胸部模型 | [chest/](chest/) · 正向胸推 B1、B2、C | [EXP-022 策略](chest/policy/README.md) · [胸推仿真](chest/simulation/README.md) |
+| 复现原肩部模型 | [shoulder/](shoulder/) · 左右肩前后侧，两档球速 | [EXP-079 策略](shoulder/policy/README.md) · [肩推仿真](shoulder/simulation/README.md) |
 
-胸部估计器根据本体历史输出原生格式 8D。原 EXP-022 策略使用最近四帧 8D 和自己的 96D 本体观测，输出 29D 关节动作。估计器与策略分别有独立权重和入口，B1、B2、C 共用一个胸部估计器。安装与 CPU 联调见[胸部 README](chest/README.md)。
+## CPU 快速验证
 
-想让机器人在 MuJoCo 里实际运行胸推闭环，按[仿真启动说明](chest/simulation/README.md)克隆 SMP 子模块、安装 CUDA 环境并运行真值／估计对照。
+使用 Python 3.11 或以上版本。以下命令从新克隆开始，安装融合包及其复用的肩部网络定义。CPU 回放直接使用随仓库提供的本体片段。
 
-肩部版估计器并行发布 8D 力和两个镜像路由位。CPU 示例、两档闭环结果和仿真说明见[肩部 README](shoulder/README.md)。
+```bash
+git clone https://github.com/2860334406-tech/Force_estimator.git
+cd Force_estimator
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install ./shoulder ./fusion
+sha256sum -c fusion/SHA256SUMS
+python fusion/examples/replay.py
+python -m unittest discover -s fusion/tests -v
+```
+
+回放成功时会打印 `Verified A100 replay (3, 50, 10)`，对应三条轨迹、每条 50 个核验拍、每拍 10 维。需要原胸部估计器时再安装 `python -m pip install ./chest`。
+
+## 仿真结果
+
+在胸部 3 档、双肩 8 个工况中，每工况 200 对初态。统一估计器驱动各自原策略，胸部卸力 549/600，双肩卸力 1,315/1,600。共记录 2 次摔倒，另有 129 次因其他原因提前终止。左肩后侧两档的卸力成功率分别为 20.0% 和 38.5%。[完整结果](fusion/evaluations/README.md)列出了配对真值、卸力且跑满 12 秒的比例与终止条件。
+
+当前验证范围为 G1 的单点胸推和肩推仿真。上层任务选择对应的卸力策略。多点同时受力、其他部位、自动切换策略和实机表现尚未验证。

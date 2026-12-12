@@ -131,9 +131,14 @@ def run_arm(args, arm, actor, feature, prior):
             dofs = torch.as_tensor(addresses, device=device)
             imu = int(env.sim.mj_model.sensor("robot/imu_lin_acc").adr[0])
             pipe = stack.enter_context(FeaturePipe(feature, SIM / "assets/refs.npy", args.n, args.workers))
-            estimator = ChestEstimator(
-                CHEST / "weights/g1_chest_native8_20261204.pt", batch_size=args.n, device=device
-            )
+            if args.estimator == "fusion":
+                from g1_fused_estimator import FusedEstimator
+                checkpoint = CHEST.parent / "fusion/weights/V2-F-head.pt"
+                estimator = FusedEstimator(checkpoint, batch_size=args.n, device=device)
+            else:
+                estimator = ChestEstimator(
+                    CHEST / "weights/g1_chest_native8_20261204.pt", batch_size=args.n, device=device
+                )
             if not np.isclose(ctl.weight, estimator.weight_N):
                 raise RuntimeError("Estimator and scene use different robot weights")
 
@@ -218,6 +223,7 @@ def run_arm(args, arm, actor, feature, prior):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--estimator", choices=("chest", "fusion"), default="chest")
     parser.add_argument("--grade", choices=GRADES, default="C")
     parser.add_argument("--n", type=int, default=8, help="Number of paired initial states")
     parser.add_argument("--workers", type=int, default=4, help="CPU feature worker processes")
@@ -252,7 +258,7 @@ def main():
         if rows["native"][key] != rows["estimated"][key]:
             raise RuntimeError(f"Native and estimated runs differ at {key}")
 
-    result = {"grade": args.grade, "seed": args.seed, "n_pairs": args.n, **rows}
+    result = {"estimator": args.estimator, "grade": args.grade, "seed": args.seed, "n_pairs": args.n, **rows}
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")
     for arm, values in rows.items():

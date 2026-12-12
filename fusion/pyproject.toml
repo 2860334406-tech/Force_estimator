@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "g1-fused-estimator"
+version = "1.0.0"
+description = "G1 chest and shoulder contact estimator (V2-F adapted force head)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["g1-shoulder-estimator==1.0.0", "torch>=2.9,<2.12", "numpy>=1.26,<3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

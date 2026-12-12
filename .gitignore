@@ -22,3 +22,6 @@ outputs/
 
 # Shoulder release fixture
 !shoulder/fixtures/shoulder_ball_015.npz
+
+# V2-F paired CPU replay and GPU reference outputs
+!fusion/fixtures/chest_shoulders.npz
